@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/images/logo.png" height="115px" alt="assetfeed-index-from-posts-example" />
+  <img src="./images/logo.png" height="115px" alt="assetfeed-index-from-posts-example" />
 </p>
 
 <p align="center">
