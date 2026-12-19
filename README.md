@@ -228,8 +228,3 @@ requirements.txt               pandas and pyarrow
 assets/images/logo.png
 ```
 
-## Disclaimer
-
-This is an example of the mechanics, not trading advice. The result on your data depends on the
-period, the universe of coins, the fees and the quality of the labels. Past performance does not
-predict future returns.
